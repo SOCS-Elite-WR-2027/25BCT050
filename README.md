@@ -1,0 +1,2 @@
+# 25BCT050
+Student repository - SATHYAPRIYA S - 25BCT050
